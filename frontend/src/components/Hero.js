@@ -16,58 +16,67 @@ const Hero = () => {
 
   return (
     <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-rose-50 via-white to-pink-50">
-      {/* Background Image with Overlay */}
+      {/* Background Image with Subtle Overlay */}
       <div className="absolute inset-0 z-0">
         <picture>
           <source srcSet="/images/hero-salon.webp" type="image/webp" />
           <img
-            src="/images/hero-salon.jpg"
-            alt="Sumaya Beauty Salon"
-            className="w-full h-full object-cover opacity-20"
+            src="/images/hero-salon.webp"
+            alt="Sumaya Beauty Salon - Premium Interior"
+            className="w-full h-full object-cover opacity-15"
             width="1920"
             height="1080"
             loading="eager"
           />
         </picture>
-        <div className="absolute inset-0 bg-gradient-to-br from-rose-100/60 via-white/80 to-pink-100/60"></div>
+        <div className="absolute inset-0 bg-gradient-to-br from-rose-50/70 via-white/85 to-pink-50/70"></div>
       </div>
 
-      {/* Decorative Elements */}
-      <div className="absolute top-20 left-10 w-72 h-72 bg-rose-200/30 rounded-full blur-3xl"></div>
-      <div className="absolute bottom-20 right-10 w-96 h-96 bg-pink-200/30 rounded-full blur-3xl"></div>
+      {/* Subtle Decorative Elements */}
+      <div className="absolute top-32 left-16 w-64 h-64 bg-rose-200/20 rounded-full blur-3xl"></div>
+      <div className="absolute bottom-32 right-16 w-80 h-80 bg-pink-200/20 rounded-full blur-3xl"></div>
 
       {/* Content */}
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 text-center">
-        <div className="space-y-8 animate-fade-in">
-          {/* Icon */}
+      <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-32 text-center">
+        <div className="space-y-10">
+          {/* Premium Icon */}
           <div className="flex justify-center">
-            <div className="p-4 bg-white/80 backdrop-blur-sm rounded-full shadow-lg">
-              <Sparkles className="w-12 h-12 text-rose-500" />
+            <div className="p-4 bg-white/90 backdrop-blur-sm rounded-2xl shadow-xl">
+              <Sparkles className="w-10 h-10 text-rose-500" strokeWidth={2} />
             </div>
           </div>
 
-          {/* Title */}
-          <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-gray-900 leading-tight">
-            <span className="block mb-2">{t.hero.title}</span>
-            <span className="block text-3xl sm:text-4xl lg:text-5xl bg-gradient-to-r from-rose-500 via-pink-500 to-rose-400 bg-clip-text text-transparent">
+          {/* Main Headline */}
+          <div className="space-y-4">
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight tracking-tight">
+              {t.hero.title}
+            </h1>
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-semibold bg-gradient-to-r from-rose-500 via-pink-500 to-rose-400 bg-clip-text text-transparent leading-tight">
               {t.hero.subtitle}
-            </span>
-          </h1>
+            </h2>
+          </div>
 
-          {/* Description */}
-          <p className="max-w-2xl mx-auto text-lg sm:text-xl text-gray-700 leading-relaxed">
+          {/* Description - Premium Spacing */}
+          <p className="max-w-3xl mx-auto text-base sm:text-lg lg:text-xl text-gray-700 leading-relaxed font-light px-4">
             {t.hero.description}
           </p>
 
-          {/* CTA Button */}
-          <div className="pt-4">
+          {/* CTA Button - Premium Design */}
+          <div className="pt-6">
             <button
               onClick={scrollToContact}
-              className="group relative inline-flex items-center justify-center px-8 py-4 text-lg font-semibold text-white bg-gradient-to-r from-rose-500 to-pink-500 rounded-full shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300"
+              className="group relative inline-flex items-center justify-center px-10 py-4 text-base sm:text-lg font-semibold text-white bg-gradient-to-r from-rose-500 to-pink-500 rounded-full shadow-xl hover:shadow-2xl hover:scale-105 transition-all duration-300 ease-out"
             >
               <span className="relative z-10">{t.hero.cta}</span>
               <div className="absolute inset-0 bg-gradient-to-r from-rose-600 to-pink-600 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
             </button>
+          </div>
+
+          {/* Trust Badge */}
+          <div className="pt-8">
+            <p className="text-sm text-gray-500 font-light tracking-wide">
+              {language === 'uz' ? '🌟 Eng Yaxshi Ayollar Saloni - Toshkent' : '🌟 Ведущий Женский Салон - Ташкент'}
+            </p>
           </div>
         </div>
       </div>
