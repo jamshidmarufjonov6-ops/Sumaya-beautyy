@@ -33,7 +33,14 @@ const resources = {
           title: "Tabiiy Makiyaj",
           description: "Kundalik elegant ko'rinish uchun yengil va tabiiy makiyaj. Sizning go'zalligingizni ta'kidlaydigan professional yondashuv."
         },
-        pricing: "Narx uchun bog'laning"
+        eyelash: {
+          title: "Kirpik Extensiyasi",
+          description: "Tabiiy va hajmli kirpiklar uchun professional extensiya xizmati. Uzoq davom etadigan chiroyli ko'rinish."
+        },
+        eyebrow: {
+          title: "Qosh Laminatsiyasi",
+          description: "Qoshlaringizni mukammal shaklga soladigan zamonaviy laminatsiya xizmati. Professional va uzoq muddatli natija."
+        }
       },
       about: {
         title: "Professional Mutaxassislar",
@@ -100,7 +107,14 @@ const resources = {
           title: "Натуральный Макияж",
           description: "Легкий и естественный макияж для элегантного повседневного образа. Профессиональный подход, подчеркивающий вашу красоту."
         },
-        pricing: "Свяжитесь для уточнения цены"
+        eyelash: {
+          title: "Наращивание Ресниц",
+          description: "Профессиональное наращивание ресниц для естественного и объемного взгляда. Долговременный красивый результат."
+        },
+        eyebrow: {
+          title: "Ламинирование Бровей",
+          description: "Современная услуга ламинирования, придающая бровям идеальную форму. Профессиональный и долговременный результат."
+        }
       },
       about: {
         title: "Профессиональные Специалисты",
