@@ -1,0 +1,16 @@
+{
+  "short_name": "Sumaya Salon",
+  "name": "Sumaya Beauty Salon",
+  "description": "Professional women's makeup and beauty salon",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#fb7185",
+  "background_color": "#ffffff"
+}
