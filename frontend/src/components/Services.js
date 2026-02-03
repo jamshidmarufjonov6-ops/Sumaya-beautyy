@@ -1,6 +1,6 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
-import { Crown, Sparkles, Sun } from 'lucide-react';
+import { Crown, Sparkles, Sun, Eye, Scissors } from 'lucide-react';
 
 const Services = () => {
   const { t } = useTranslation();
@@ -26,6 +26,20 @@ const Services = () => {
       description: t('services.natural.description'),
       image: '/images/natural.webp',
       gradient: 'from-[#D4AF37] to-[#E5C050]'
+    },
+    {
+      icon: Eye,
+      title: t('services.eyelash.title'),
+      description: t('services.eyelash.description'),
+      image: '/images/eyelash.webp',
+      gradient: 'from-[#E5C050] to-[#D4AF37]'
+    },
+    {
+      icon: Scissors,
+      title: t('services.eyebrow.title'),
+      description: t('services.eyebrow.description'),
+      image: '/images/eyebrow.webp',
+      gradient: 'from-[#C4A032] to-[#E5C050]'
     }
   ];
 
@@ -42,8 +56,8 @@ const Services = () => {
           </p>
         </div>
 
-        {/* Services Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        {/* Services Grid - 5 services */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {services.map((service, index) => (
             <div
               key={index}
@@ -73,12 +87,9 @@ const Services = () => {
                 <h3 className="text-2xl font-bold text-[#2C2C2C] mb-3">
                   {service.title}
                 </h3>
-                <p className="text-gray-600 leading-relaxed mb-6">
+                <p className="text-gray-600 leading-relaxed">
                   {service.description}
                 </p>
-                <button className="text-[#D4AF37] font-semibold hover:text-[#C4A032] transition-colors duration-200">
-                  {t('services.pricing')} →
-                </button>
               </div>
             </div>
           ))}
