@@ -17,10 +17,8 @@ const Footer = () => {
             <h3 className="text-3xl font-bold bg-gradient-to-r from-rose-400 to-pink-300 bg-clip-text text-transparent">
               Sumaya Beauty Salon
             </h3>
-            <p className="text-gray-400 leading-relaxed">
-              {language === 'uz' 
-                ? 'Professional ayollar makiyaji va go\'zallik saloni. Sizning go\'zalligingiz bizning san\'atimiz.'
-                : 'Профессиональный женский салон макияжа и красоты. Ваша красота - наше искусство.'}
+            <p className="text-gray-400 leading-relaxed text-sm">
+              {t.footer.tagline}
             </p>
           </div>
 
