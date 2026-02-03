@@ -35,12 +35,17 @@ const About = () => {
           {/* Image */}
           <div className="relative">
             <div className="absolute -inset-4 bg-gradient-to-r from-rose-200 to-pink-200 rounded-3xl blur-2xl opacity-30"></div>
-            <img
-              src="https://images.pexels.com/photos/4974568/pexels-photo-4974568.jpeg"
-              alt="Sumaya Beauty Salon Interior"
-              className="relative rounded-3xl shadow-2xl w-full h-[500px] object-cover"
-              loading="lazy"
-            />
+            <picture>
+              <source srcSet="/images/about-salon.webp" type="image/webp" />
+              <img
+                src="/images/about-salon.jpg"
+                alt="Sumaya Beauty Salon Interior"
+                className="relative rounded-3xl shadow-2xl w-full h-[500px] object-cover"
+                width="1000"
+                height="500"
+                loading="lazy"
+              />
+            </picture>
           </div>
 
           {/* Content */}

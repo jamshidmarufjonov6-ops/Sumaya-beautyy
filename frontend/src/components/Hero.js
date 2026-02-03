@@ -18,12 +18,17 @@ const Hero = () => {
     <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-rose-50 via-white to-pink-50">
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
-        <img
-          src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6"
-          alt="Sumaya Beauty Salon"
-          className="w-full h-full object-cover opacity-20"
-          loading="eager"
-        />
+        <picture>
+          <source srcSet="/images/hero-salon.webp" type="image/webp" />
+          <img
+            src="/images/hero-salon.jpg"
+            alt="Sumaya Beauty Salon"
+            className="w-full h-full object-cover opacity-20"
+            width="1920"
+            height="1080"
+            loading="eager"
+          />
+        </picture>
         <div className="absolute inset-0 bg-gradient-to-br from-rose-100/60 via-white/80 to-pink-100/60"></div>
       </div>
 

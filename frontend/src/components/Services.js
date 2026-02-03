@@ -12,21 +12,21 @@ const Services = () => {
       icon: Sparkles,
       title: t.services.bridal.title,
       description: t.services.bridal.description,
-      image: 'https://images.pexels.com/photos/5065854/pexels-photo-5065854.jpeg',
+      image: '/images/service-bridal',
       gradient: 'from-rose-500 to-pink-500'
     },
     {
       icon: Star,
       title: t.services.evening.title,
       description: t.services.evening.description,
-      image: 'https://images.unsplash.com/photo-1589710751893-f9a6770ad71b',
+      image: '/images/service-evening',
       gradient: 'from-pink-500 to-rose-400'
     },
     {
       icon: Sun,
       title: t.services.daily.title,
       description: t.services.daily.description,
-      image: 'https://images.pexels.com/photos/5732998/pexels-photo-5732998.jpeg',
+      image: '/images/service-daily',
       gradient: 'from-rose-400 to-pink-400'
     }
   ];
@@ -53,12 +53,17 @@ const Services = () => {
             >
               {/* Image */}
               <div className="relative h-64 overflow-hidden">
-                <img
-                  src={service.image}
-                  alt={service.title}
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                  loading="lazy"
-                />
+                <picture>
+                  <source srcSet={`${service.image}.webp`} type="image/webp" />
+                  <img
+                    src={`${service.image}.jpg`}
+                    alt={service.title}
+                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                  />
+                </picture>
                 <div className={`absolute inset-0 bg-gradient-to-t ${service.gradient} opacity-20 group-hover:opacity-30 transition-opacity duration-300`}></div>
               </div>
 
