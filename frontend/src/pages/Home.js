@@ -5,6 +5,7 @@ const Header = lazy(() => import('../components/Header'));
 const Hero = lazy(() => import('../components/Hero'));
 const About = lazy(() => import('../components/About'));
 const Services = lazy(() => import('../components/Services'));
+const Portfolio = lazy(() => import('../components/Portfolio'));
 const Contact = lazy(() => import('../components/Contact'));
 const Footer = lazy(() => import('../components/Footer'));
 
@@ -29,6 +30,9 @@ const Home = () => {
       </Suspense>
       <Suspense fallback={<SectionLoader />}>
         <Services />
+      </Suspense>
+      <Suspense fallback={<SectionLoader />}>
+        <Portfolio />
       </Suspense>
       <Suspense fallback={<SectionLoader />}>
         <Contact />

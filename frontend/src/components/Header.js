@@ -49,6 +49,9 @@ const Header = memo(() => {
             <button onClick={() => scrollToSection('services')} className="text-gray-700 hover:text-rose-500 transition-colors duration-200 font-medium">
               {t.nav.services}
             </button>
+            <button onClick={() => scrollToSection('portfolio')} className="text-gray-700 hover:text-rose-500 transition-colors duration-200 font-medium">
+              {language === 'uz' ? 'Portfolio' : 'Портфолио'}
+            </button>
             <button onClick={() => scrollToSection('contact')} className="text-gray-700 hover:text-rose-500 transition-colors duration-200 font-medium">
               {t.nav.contact}
             </button>
@@ -102,6 +105,9 @@ const Header = memo(() => {
             </button>
             <button onClick={() => scrollToSection('services')} className="block w-full text-left px-4 py-2 text-gray-700 hover:bg-rose-50 hover:text-rose-500 rounded-lg transition-colors duration-200">
               {t.nav.services}
+            </button>
+            <button onClick={() => scrollToSection('portfolio')} className="block w-full text-left px-4 py-2 text-gray-700 hover:bg-rose-50 hover:text-rose-500 rounded-lg transition-colors duration-200">
+              {language === 'uz' ? 'Portfolio' : 'Портфолио'}
             </button>
             <button onClick={() => scrollToSection('contact')} className="block w-full text-left px-4 py-2 text-gray-700 hover:bg-rose-50 hover:text-rose-500 rounded-lg transition-colors duration-200">
               {t.nav.contact}
