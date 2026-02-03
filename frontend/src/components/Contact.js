@@ -29,13 +29,16 @@ const Contact = () => {
   ];
 
   return (
-    <section id="contact" className="py-24 bg-white">
+    <section id="contact" className="py-24 bg-gradient-to-br from-white via-rose-50/30 to-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
-        <div className="text-center mb-16">
+        <div className="text-center mb-12">
           <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">
             {t.contact.title}
           </h2>
+          <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+            {t.contact.callToAction}
+          </p>
         </div>
 
         {/* Contact Cards */}
@@ -43,7 +46,7 @@ const Contact = () => {
           {contactInfo.map((info, index) => (
             <div
               key={index}
-              className="group relative bg-gradient-to-br from-rose-50 to-pink-50 rounded-3xl p-8 text-center hover:shadow-xl transition-all duration-300 hover:-translate-y-2"
+              className="group relative bg-white rounded-3xl p-8 text-center shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-gray-100"
             >
               {/* Icon */}
               <div className="inline-flex p-4 bg-gradient-to-br from-rose-500 to-pink-500 rounded-2xl shadow-lg mb-6 group-hover:scale-110 transition-transform duration-300">
@@ -59,18 +62,18 @@ const Contact = () => {
               {info.link ? (
                 <a
                   href={info.link}
-                  className="text-lg text-gray-700 hover:text-rose-500 transition-colors duration-200 break-words"
+                  className="text-lg text-gray-700 hover:text-rose-500 transition-colors duration-200 break-words font-medium"
                 >
                   {info.detail}
                 </a>
               ) : (
-                <p className="text-lg text-gray-700 break-words">
+                <p className="text-base text-gray-700 break-words leading-relaxed">
                   {info.detail}
                 </p>
               )}
 
               {/* Decorative Corner */}
-              <div className="absolute top-0 right-0 w-20 h-20 bg-gradient-to-br from-rose-300/20 to-transparent rounded-bl-full"></div>
+              <div className="absolute top-0 right-0 w-20 h-20 bg-gradient-to-br from-rose-100/30 to-transparent rounded-bl-full"></div>
             </div>
           ))}
         </div>
